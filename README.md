@@ -27,3 +27,4 @@ A full-stack AI voice assistant built with Python, FastAPI, and free APIs.
 3. Add your Gemini API key to a `.env` file
 4. Run `uvicorn app.main:app --reload`
 5. Open `http://127.0.0.1:8000/`
+6. Live Demo : 'https://voice-assistant-vl2r.onrender.com'
