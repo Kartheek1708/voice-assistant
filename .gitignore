@@ -6,3 +6,7 @@ data/*.wav
 data/*.mp3
 data/*.webm
 data/*.ogg
+*.tmp
+.DS_Store
+*_backup.py
+data/*.m4a
