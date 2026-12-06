@@ -55,7 +55,7 @@ voice-assistant/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/voice-assistant.git
+git clone https://github.com/Kartheek1708/voice-assistant.git
 ```
 
 ### 2. Navigate to the Project Directory
